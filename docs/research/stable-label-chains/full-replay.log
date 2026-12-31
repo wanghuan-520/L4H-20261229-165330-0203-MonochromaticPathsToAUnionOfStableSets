@@ -1,0 +1,3 @@
+'StableUnion.reaches_one_color' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChainKernel.cover_by_label_chains' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay passed
